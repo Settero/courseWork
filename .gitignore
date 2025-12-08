@@ -1,0 +1,66 @@
+# ---- OS ----
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# ---- IDE / Editors ----
+# VS / Rider / VSCode
+.vs/
+.vscode/
+.idea/
+
+# ---- Build outputs ----
+bin/
+obj/
+out/
+[Bb]uild/
+
+# ---- User-specific files ----
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+
+# ---- Logs ----
+*.log
+logs/
+
+# ---- ASP.NET / EF Core ----
+# SQLite database
+*.db
+*.db-shm
+*.db-wal
+
+# EF Migrations metadata (НЕ удалается, миграции нужны)
+#migrations/   <-- НЕ игнорируем, иначе миграции пропадут
+
+# ---- Secrets ----
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.json
+secrets.json
+
+# Но НЕ игнорируем основной appsettings.json
+!appsettings.json
+
+# ---- Publish output ----
+publish/
+wwwroot/dist/
+wwwroot/lib/
+
+# ---- Node / Frontend (если вдруг появится) ----
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ---- Other ----
+*.swp
+*.swo
+*.tmp
+*.temp
+*.bak
+*.cache
